@@ -1,4 +1,4 @@
-**Donald Irvine: **
+**Donald Irvine:**
 Major: Software Development & Security Major
 Age: 31
 Location: Colorado Springs, Colorado
