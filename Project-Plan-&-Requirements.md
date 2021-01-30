@@ -1,6 +1,6 @@
-<p align="center">
-# Title: Project Plan
-</p>
+<h1 align="center">
+Title: Project Plan
+</h1>
 
 **Main Features:**
 
