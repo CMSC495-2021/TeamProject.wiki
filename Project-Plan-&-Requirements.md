@@ -1,8 +1,8 @@
+<!-- <br>
 <br>
 <br>
 <br>
-<br>
-<br>
+<br> -->
 <h1 align="center">Title: Project Plan</h1>
 <p align="center">Revision: 3</p>
 <p align="center">Class Number: CMSC 495</p>
