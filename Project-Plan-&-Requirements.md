@@ -2,6 +2,8 @@
 
 **Main Features:**
 
+\pagebreak
+
 **Technologies Used:**
 
 **Project Roles:**
