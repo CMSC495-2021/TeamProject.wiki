@@ -1,4 +1,6 @@
-**Project Name:**
+<p align="center">
+# Title: Project Plan
+</p>
 
 **Main Features:**
 
