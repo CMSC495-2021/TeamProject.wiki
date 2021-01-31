@@ -1,12 +1,17 @@
 <!-- Cover Page -->
 # Title: Project Plan
 
-Revision: 3
-Class Number: CMSC 495
-Section: 6380
-Date: January 23, 2021
-Group Number: 2
-Group Members: Phillip Barazotto, Donald Irvine, James Moore, Rebecca Medley
+###### Revision: 3
+
+###### Class Number: CMSC 495
+
+###### Section: 6380
+
+###### Date: January 23, 2021
+
+###### Group Number: 2
+
+###### Group Members: Phillip Barazotto, Donald Irvine, James Moore, Rebecca Medley
 
 <!-- Revision Table -->
 # Revision History
@@ -19,11 +24,11 @@ Group Members: Phillip Barazotto, Donald Irvine, James Moore, Rebecca Medley
 
 # Project Plan
 
-## Requirement Specifications
+### Requirement Specifications
 
    Group 2’s project topic is a chat client that allows users to create profiles in order to chat with other users within the application.
 
-## System Specifications
+### System Specifications
 
    1. _Development Platform_
       1. Hardware - MacBook Air (M1) (macOS Big Sur) (11.0.1)
