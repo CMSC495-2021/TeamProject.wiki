@@ -22,6 +22,7 @@
 | 2          | 01/23/2021 | Modified Project dates / updated project hardware and software | Donald Irvine, James Moore, Phillip Barazotto |
 | 3          | 01/30/2021 | Updated Schedule IAW Analysis                                  | James Moore                                   |
 
+<!-- Main document -->
 # Project Plan
 
 ### Requirement Specifications
