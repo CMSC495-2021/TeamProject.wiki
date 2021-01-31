@@ -1,18 +1,16 @@
-<!-- Uncomment line below for printing -->
-<!-- <br><br><br><br><br>-->
+<!-- Cover Page -->
+# Title: Project Plan
 
-<h1 align="center">Title: Project Plan</h1>
-<p align="center">Revision: 3</p>
-<p align="center">Class Number: CMSC 495</p>
-<p align="center">Section: 6380</p>
-<p align="center">Date: January 23, 2020</p>
-<p align="center">Group Number: 2</p>
-<p align="center">Group Members: Phillip Barazotto, Donald Irvine, James Moore, Rebecca Medley</p>
-
-<!-- Uncomment line below for printing -->
-<!-- Pagebreak -->
+Revision: 3
+Class Number: CMSC 495
+Section: 6380
+Date: January 23, 2021
+Group Number: 2
+Group Members: Phillip Barazotto, Donald Irvine, James Moore, Rebecca Medley
 
 <!-- Revision Table -->
+# Revision History
+
 | Revision # | Date       | Description                                                    | Name                                          |
 | ---------- | ---------- | -------------------------------------------------------------- | --------------------------------------------- |
 | 1          | 01/22/2021 | Completed initial topic & requirtement description             | Rebecca Medley                                |
@@ -21,10 +19,12 @@
 
 # Project Plan
 
-1. **Requirement Specifications**
+## Requirement Specifications
+
    Group 2’s project topic is a chat client that allows users to create profiles in order to chat with other users within the application.
 
-2. **System Specifications**
+## System Specifications
+
    1. _Development Platform_
       1. Hardware - MacBook Air (M1) (macOS Big Sur) (11.0.1)
       2. Software - AWS Cloud9 IDE, AWS dynamoDB, Elastic Beanstalk, S3 Bucket, PyCharm, VSCode
@@ -33,9 +33,12 @@
       2. Software - A minimum of one the following browsers; Internet Explorer 10, Edge 12, Firefox 21, Chrome 23, Safari 6.
    3. _Operating System_
       1. Minimum: Windows 7, OSx 10, iOS 6, Android 8, or any operating system that can run one of the minimum web browsers listed above.
-3. **Software Management**
+
+### Software Management
+
    1. We plan to control different versions of our software using GIT. This will be controlled and accessed through gitHub.com. For each feature that we individually develop we will create a branch, and merge back to the main branch after code reviews.
-4. **Project Schedule**
+
+### Project Schedule
 
 | Week | Task                          | Duration | Start - End | Personnel       |
 | ---- | ----------------------------- | -------- | ----------- | --------------- |
